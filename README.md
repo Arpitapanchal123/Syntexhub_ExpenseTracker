@@ -1,16 +1,59 @@
-# React + Vite
+# 💰 Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive and user-friendly Expense Tracker built using React.js as part of the SyntexHub Internship Week 1 Project.
 
-Currently, two official plugins are available:
+## 📌 Project Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The Expense Tracker helps users manage their daily expenses in an easy and organized way. Users can add expenses, select categories, search expenses, view total spending, and delete expenses.
 
-## React Compiler
+The application also stores expense data in the browser using LocalStorage.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the Oxlint configuration
+- Add new expenses
+- Delete expenses
+- Search expenses
+- Category-wise expense tracking
+- Calculate total expenses
+- Display total number of expense records
+- LocalStorage data persistence
+- Responsive design for desktop, tablet and mobile
+- Clean and simple user interface
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🛠️ Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- LocalStorage
+
+## ⚛️ React Hooks Used
+
+This project demonstrates the use of:
+
+- `useState` - Managing form and expense data
+- `useEffect` - Saving data to LocalStorage
+- `useRef` - Managing input focus
+- `useMemo` - Optimizing calculations and filtering
+- `useCallback` - Optimizing event handler functions
+
+## 📂 Project Structure
+
+```text
+Syntexhub_ExpenseTracker/
+│
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
